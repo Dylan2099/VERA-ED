@@ -1,0 +1,9 @@
+google-genai>=1.0.0
+SpeechRecognition>=3.10.4
+PyAudioWPatch>=0.2.12.8
+edge-tts>=6.1.12
+pygame-ce>=2.5.7
+keyboard>=0.13.5
+python-dotenv>=1.0.1
+requests>=2.32.0
+watchdog>=4.0.0
