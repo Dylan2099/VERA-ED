@@ -1,14 +1,45 @@
+# Secretos y entornos locales
 .env
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+.env.*
+!.env.example
+
+# Entornos virtuales de Python
 .venv/
 venv/
 env/
-.idea/
-.vscode/
-*.egg-info/
+
+# Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribución / paquetes
 build/
 dist/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# Caches y herramientas
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# IDEs / editores
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Sistema operativo
 .DS_Store
+Thumbs.db
+desktop.ini
+
+# Carpetas de prueba / volcado que generamos durante el desarrollo
+_probe/
+*.lock
+.vera.lock
